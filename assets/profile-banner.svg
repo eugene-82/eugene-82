@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="258" viewBox="0 0 1120 258" role="img" aria-labelledby="title description">
+  <title id="title">eugene-82</title>
+  <desc id="description">Developer profile focused on Python, AI applications, and automation.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#101c42"/>
+      <stop offset=".58" stop-color="#1d316e"/>
+      <stop offset="1" stop-color="#274fb1"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0" gradientUnits="objectBoundingBox">
+      <stop stop-color="#79a3ff"/>
+      <stop offset="1" stop-color="#d2e1ff"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#b8cfff" stroke-opacity=".12"/>
+    </pattern>
+    <clipPath id="bounds"><rect width="1120" height="258" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#bounds)">
+    <rect width="1120" height="258" fill="url(#background)"/>
+    <path d="M644 0H1120V258H521Z" fill="url(#grid)"/>
+    <path d="M69 60H141" stroke="#83afff" stroke-width="4" stroke-linecap="round"/>
+    <text x="69" y="97" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="3.2" fill="#bfd3ff">DEVELOPER PORTFOLIO</text>
+    <text x="65" y="172" font-family="Arial, sans-serif" font-size="82" font-weight="800" letter-spacing="-4" fill="#fff">eugene-82</text>
+    <text x="70" y="213" font-family="Arial, sans-serif" font-size="21" font-weight="500" fill="#d9e5ff">Python backend  /  AI applications  /  Automation</text>
+    <g fill="none" stroke="url(#line)" stroke-width="2">
+      <path d="M725 155H766L799 108H874L903 135H974"/>
+      <path d="M799 108V73H891L924 52H1006" opacity=".68"/>
+      <path d="M874 108V177L913 207H1009" opacity=".68"/>
+      <circle cx="725" cy="155" r="9" fill="#274989"/><circle cx="799" cy="108" r="13" fill="#274989"/>
+      <circle cx="874" cy="108" r="14" fill="#274989"/><circle cx="974" cy="135" r="9" fill="#274989"/>
+      <circle cx="1006" cy="52" r="6" fill="#84adff"/><circle cx="1009" cy="207" r="7" fill="#84adff"/>
+    </g>
+  </g>
+</svg>

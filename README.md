@@ -1,8 +1,17 @@
-# 신민혁 · eugene-82
+![eugene-82 · Python Backend, AI Applications, Automation](./assets/profile-banner.svg)
+
+# 신민혁
 
 Python으로 AI 서비스와 개발 도구를 만듭니다. 제품 리뷰의 출처를 검증하는 서비스, 협업 이벤트를 재생하는 시제품, 반복 작업을 줄이는 GIF 제작 도구를 만들었습니다.
 
-**기술**　Python · FastAPI · Django · TypeScript · React
+## 기술 스택
+
+![Python](https://img.shields.io/badge/Python-306998?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-087F75?style=for-the-badge&logo=fastapi&logoColor=white)
+![Django](https://img.shields.io/badge/Django-205A46?style=for-the-badge&logo=django&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-265DAA?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-203E59?style=for-the-badge&logo=react&logoColor=61DAFB)
+![C](https://img.shields.io/badge/C-394781?style=for-the-badge&logo=c&logoColor=white)
 
 ## 대표 프로젝트
 
